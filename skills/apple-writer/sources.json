@@ -1,0 +1,16 @@
+{
+	"twitter_accounts": ["MarkGurman", "MingChiKuo", "_AppleHub", "Apple"],
+	"weibo_keywords": ["Apple", "iPhone", "MacBook", "Vision Pro"],
+	"websites": [
+		"https://www.macrumors.com/",
+		"https://9to5mac.com/",
+		"https://appleinsider.com/"
+	],
+	"topics": [
+		"MacBook",
+		"Vision Pro",
+		"Personnel Changes",
+		"Stocks",
+		"New Products"
+	]
+}
